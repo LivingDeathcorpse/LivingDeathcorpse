@@ -31,6 +31,3 @@
 
 [![Join Discord](https://img.shields.io/badge/JOIN_MY_DISCORD-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/wEeZz9ySxg)   Type o Negative fan server.
 
-<a href="https://discord.gg/AfwwHxD8Gy">
-  <img src="https://img.shields.io/badge/JOIN%20OUR%20DISCORD-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Join our Discord">
-</a>     Slipknot fan server.
